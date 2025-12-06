@@ -1,0 +1,16 @@
+# c/BUILD.gn
+
+shared_library("ffi_demo") {
+  sources = [
+    "impl.c",
+    "ffi.c",
+  ]
+
+  public = [
+    "impl.h",
+  ]
+
+  # 这里如果你有公用编译选项，也可以加 configs
+  # 比如:
+  # configs += [ "//build:compiler_defaults" ]  // 这类在 BUILDCONFIG 里已经设过
+}
